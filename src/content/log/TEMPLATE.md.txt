@@ -1,0 +1,20 @@
+---
+title: your title here
+date: 2026-12-05
+type: note
+---
+
+write your note here in plain text. leave a blank line between paragraphs.
+
+## a heading if you want one
+
+- a bullet point
+- another one
+
+[link text](https://example.com)
+
+(how to use this: copy this file, rename it to something like
+2026-12-05-my-first-note.md  (it must end in .md, no .txt), change the four
+lines at the top, delete this paragraph, write your note, commit.
+type is either  note  (quick dev diary)  or  writeup  (polished).
+optional extra line in the top block:  project: homelab)

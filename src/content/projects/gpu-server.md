@@ -2,7 +2,7 @@
 title: gpu server
 order: 2
 status: planned
-blurb: planned three-gpu server for local ai
+blurb: three-gpu server for local ai
 ---
 ## goal
 
@@ -21,7 +21,7 @@ planned. nothing is bought or built yet.
 ## what i still need to work out
 
 - cpu, motherboard and ram
-- power and cooling for two gpus
+- power and cooling for three gpus
 - how to pass the gpus through to a vm
 
 ## why
