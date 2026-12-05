@@ -21,4 +21,14 @@ const projects = defineCollection({
   }),
 });
 
-export const collections = { log, projects };
+const aiProjects = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/ai-projects' }),
+  schema: z.object({
+    title: z.string(),
+    order: z.number(),
+    status: z.enum(['running', 'shipped', 'in progress', 'planned', 'dropped']),
+    blurb: z.string(),
+  }),
+});
+
+export const collections = { log, projects, aiProjects };

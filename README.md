@@ -21,3 +21,7 @@ edit `src/data/skills.json`. each skill is one line with `name`, `group` (`know`
 ## if something breaks
 
 check the "actions" tab on github for a red x, and paste the error to claude.
+
+## add an ai project
+
+same as "add a project", but in `src/content/ai-projects/`. copy `war-sim.md`. `status` can also be `dropped`.
