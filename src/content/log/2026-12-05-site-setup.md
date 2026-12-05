@@ -9,6 +9,6 @@ This site was designed to be a portfolio showcase, along with a log of what i'm 
 I decided almost everything myself. The look, the fonts, what goes on it, and what to cut. The ai helped me brainstorm and pick the stack (astro, published on github pages), and it wrote the scripts for me to copy and edit to my liking.
 I will admit that ai has edited the repo directly at times.
 
-I update the site through plain markdown files that I push to github. I can't read or write javascript yet, so i recently cut the lab (interactive demos i couldn't explain) and kept the site simple enough that i can understand it myself.
+I update the site through plain markdown files that I push to github. I can't read or write javascript yet, so I recently cut the lab (interactive demos i couldn't explain) and kept the site simple enough that I can understand it myself.
 
-Next time, i'd learn to read and write javascript first, so i can customize and build the whole thing myself.
+Next time, i'd learn to read and write javascript first, so I can customize and build the whole thing myself.
